@@ -1,0 +1,8 @@
+* [Home](https://github.com/Allyans3/steam-market-api-v2/wiki)
+* [Installation](https://github.com/Allyans3/steam-market-api-v2/wiki/Installation)
+* [Microbans](https://github.com/Allyans3/steam-market-api-v2/wiki/Microbans)
+* [Creating New Object](https://github.com/Allyans3/steam-market-api-v2/wiki/Creating-New-Object)
+* [Chain Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods)
+* [Steam Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Methods)
+* [Inspect Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Inspect-Methods)
+* [Useful Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Useful-Methods)
