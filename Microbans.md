@@ -1,5 +1,3 @@
-Microbans
-----------
 In the table below shows count of requests, that you can make (without auth cookies) until get temporary ban from Steam(Akamai).
 
 
