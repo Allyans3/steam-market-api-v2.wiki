@@ -1,0 +1,1 @@
+Powered by Steam and CSGOFloat API. Is not affiliated with or endorsed by Valve Corporation.
