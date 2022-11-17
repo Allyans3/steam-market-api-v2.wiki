@@ -1,5 +1,3 @@
-# Steam Market API V2
-
 [![Latest Stable Version](https://img.shields.io/packagist/v/Allyans3/steam-market-api-v2?style=flat-square)](https://packagist.org/packages/Allyans3/steam-market-api-v2)
 [![Total Downloads](https://img.shields.io/packagist/dt/Allyans3/steam-market-api-v2?style=flat-square)](https://packagist.org/packages/Allyans3/steam-market-api-v2)
 [![License](https://img.shields.io/packagist/l/Allyans3/steam-market-api-v2?style=flat-square)](https://packagist.org/packages/Allyans3/steam-market-api-v2)
