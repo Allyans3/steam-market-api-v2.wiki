@@ -9,6 +9,7 @@ In the table below shows count of requests, that you can make (without auth cook
 | ItemOrdersActivity         | 1 / 10-15 sec |
 | ItemOrdersHistogram        | 1 / 5-10 sec  |
 | ItemPricing                | 60 / min      |
+| NewlyListed                | ?      |
 | SaleHistory                | ?      |
 | SearchItems                | ?      |
 | UserInventory              | 1 / min       |
