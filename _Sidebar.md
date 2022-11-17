@@ -6,3 +6,5 @@
 * [Steam Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Methods)
 * [Inspect Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Inspect-Methods)
 * [Useful Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Useful-Methods)
+###
+* [Old Documentation (until v3.2.3)](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation)
