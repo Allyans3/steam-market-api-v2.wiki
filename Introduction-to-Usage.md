@@ -9,7 +9,7 @@ $options = [
     'market_hash_name' => "AK-47 | Slate (Field-Tested)"
 ];
 
-var_dump($api->detailed()->getItemPricing(Apps::CSGO_ID, $options))
+var_dump($api->detailed()->getItemPricing(Apps::CSGO_ID, $options));
 ```
 
 ### Static way:
@@ -21,5 +21,5 @@ $options = [
     'market_hash_name' => "AK-47 | Slate (Field-Tested)"
 ];
 
-var_dump(SteamApi::query()->detailed()->getItemPricing(Apps::CSGO_ID, $options))
+var_dump(SteamApi::query()->detailed()->getItemPricing(Apps::CSGO_ID, $options));
 ```
