@@ -6,7 +6,7 @@ This package provides a simple interaction with the Steam Market. You can easily
 
 Based on [JaxWilko/steam-market-api](https://github.com/JaxWilko/steam-market-api)
 
-# Menu
+## Menu
 * [Home](https://github.com/Allyans3/steam-market-api-v2/wiki)
 * [Installation](https://github.com/Allyans3/steam-market-api-v2/wiki/Installation)
 * [Microbans](https://github.com/Allyans3/steam-market-api-v2/wiki/Microbans)
@@ -18,6 +18,6 @@ Based on [JaxWilko/steam-market-api](https://github.com/JaxWilko/steam-market-ap
 ###
 * [Old Documentation (until v3.2.3)](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation)
 
-# Support
+## Support
 
 Report bugs on the [issue tracker](https://github.com/Allyans3/steam-market-api-v2/issues)
