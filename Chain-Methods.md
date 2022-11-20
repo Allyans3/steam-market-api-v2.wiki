@@ -40,7 +40,8 @@ $proxy = [
 
 ### withCustomCurlOpts(array $curlOpts)
 
-Used to use your custom [CURL OPTIONS](https://www.php.net/manual/en/function.curl-setopt.php)
+Used to make request with custom [CURL OPTIONS](https://www.php.net/manual/en/function.curl-setopt.php).
+You also can use it instead of [withProxy($proxy)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#withproxyarray-proxy) method as was explained in [Old Documentation](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation#proxy)
 
 ```
 $curlOpts = [
