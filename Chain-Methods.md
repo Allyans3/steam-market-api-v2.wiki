@@ -153,6 +153,6 @@ The same as [select(array $select)](https://github.com/Allyans3/steam-market-api
 
 ### withInspectData()
 
-Used to get `inspect_items` array with data from CSGOFloat API.
+Used to get `inspect_items` array with response data from CSGOFloat API.
 
 **Only for `UserInventory` method** 
