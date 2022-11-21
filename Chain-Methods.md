@@ -53,6 +53,8 @@ Used to make request with custom [CURL OPTIONS](https://www.php.net/manual/en/fu
 
 You also can use it instead of [withProxy($proxy)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#withproxyarray-proxy) method as was explained in [Old Documentation#Proxy](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation#proxy).
 
+
+Example:
 ```
 $curlOpts = [
     CURLOPT_COOKIE => "sessionid=*****************; steamCountry=**|***************************;",
@@ -65,10 +67,89 @@ $curlOpts = [
 
 Used to select only needed keys from response.
 
+For this, you need to describe the same structure as your array. For multidimensional array with `int` keys, use `%key_name%` pattern.
+
+For example, you will get in response:
+```
+[
+    "start" => 0,
+    "page_size" => 10,
+    "total_count" => 2007,
+    "listings" => [
+        0 => [
+            "listing_id" => "4014424551600801890",
+            "asset" => [
+                "id" => "27693743966",
+                "class_id" => "4839713730",
+                "instance_id" => "480085569",
+                "market_hash_name" => "AK-47 | Slate (Field-Tested)",
+                "amount" => "1",
+                "status" => 2
+            ],
+        ],
+        1 => [
+            "listing_id" => "4014424551600801890",
+            "asset" => [
+                "id" => "27693743966",
+                "class_id" => "4839713730",
+                "instance_id" => "480085569",
+                "market_hash_name" => "AK-47 | Slate (Field-Tested)",
+                "amount" => "1",
+                "status" => 2
+            ],
+        ],
+        ...
+    ]
+]
+```
+
+And you want to get only `start`, `total_count` and some keys from `listings` array:
+
+```
+$select = [
+    "start",
+    "total_count",
+    "%listings%" => [
+        "listing_id",
+        "asset" => [
+            "id",
+            "market_hash_name"
+        ]
+    ]
+];
+```
+
+You will get:
+
+```
+[
+    "start" => 0,
+    "total_count" => 2007,
+    "listings" => [
+        0 => [
+            "listing_id" => "4014424551600801890",
+            "asset" => [
+                "id" => "27693743966",
+                "market_hash_name" => "AK-47 | Slate (Field-Tested)",
+            ],
+        ],
+        1 => [
+            "listing_id" => "4014424551600801890",
+            "asset" => [
+                "id" => "27693743966",
+                "market_hash_name" => "AK-47 | Slate (Field-Tested)",
+            ],
+        ],
+        ...
+    ]
+]
+```
 
 ### makeHidden(array $makeHidden)
 
 Used to remove unnecessary keys from response.
+
+The same as (select(array $select))[https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#makehiddenarray-makehidden], but remove keys.
 
 ### withInspectData()
 
