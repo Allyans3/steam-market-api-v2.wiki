@@ -2,7 +2,7 @@
 
 Can be called before final method (Steam Methods, Inspect Methods):
 
-```
+```php
 $api = new SteamApi();
 
 $options = [
@@ -28,7 +28,7 @@ $api->detailed()
 
 Used to get detailed response like:
 
-```
+```php
 [
     "request_headers" => [...]
     "response_headers" => [...]
@@ -77,7 +77,7 @@ You also can use it instead of [withProxy($proxy)](https://github.com/Allyans3/s
 
 
 Example:
-```
+```php
 $curlOpts = [
     CURLOPT_COOKIE => "sessionid=*****************; steamCountry=**|***************************;",
     ...
@@ -95,7 +95,7 @@ For this:
 * If you need whole array, write only key name without value.
 
 For example, you will get in response:
-```
+```php
 [
     "start" => 0,
     "page_size" => 10,
@@ -130,7 +130,7 @@ For example, you will get in response:
 
 And you want to get only `start`, `total_count` and some keys from `listings` array:
 
-```
+```php
 $select = [
     "start",
     "total_count",
@@ -146,7 +146,7 @@ $select = [
 
 You will get:
 
-```
+```php
 [
     "start" => 0,
     "total_count" => 2007,
