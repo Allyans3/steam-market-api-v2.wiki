@@ -16,7 +16,10 @@ $proxy = [
     'user_agent' => "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.135 Safari/537.36"
 ];
 
-$api->detailed()->withProxy($proxy)->makeHidden(['page_size', 'total_count'])->getItemListings(Apps::CSGO_ID, $options)
+$api->detailed()
+    ->withProxy($proxy)
+    ->makeHidden(['page_size', 'total_count'])
+    ->getItemListings(Apps::CSGO_ID, $options);
 ```
 
 ## Methods
