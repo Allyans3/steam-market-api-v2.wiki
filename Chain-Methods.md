@@ -1,5 +1,24 @@
 **v4.0.0 or later is required to use this Chain Methods.**
 
+Can be called before final method (Steam Methods, Inspect Methods):
+
+```
+$api = new SteamApi();
+
+$options = [
+    'market_hash_name' => "AK-47 | Slate (Field-Tested)"
+];
+
+$proxy = [
+    'ip' => '108.132.80.12',
+    'port' => '3128',
+    'type' => 1,
+    'user_agent' => "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.135 Safari/537.36"
+];
+
+$api->detailed()->withProxy($proxy)->makeHidden(['page_size', 'total_count'])->getItemListings(Apps::CSGO_ID, $options)
+```
+
 ## Methods
 
 ### detailed()
@@ -67,9 +86,10 @@ $curlOpts = [
 
 Used to select only needed keys from response.
 
-For this, you need to describe the same structure as your array. For multidimensional array with `int` keys, use `%key_name%` pattern.
-
-If you need whole array, use only name of key without brackets.
+For this:
+* You need to describe the same structure as your array. 
+* For multidimensional array with `int` keys, use `%key_name%` pattern.
+* If you need whole array, write only key name without value.
 
 For example, you will get in response:
 ```
@@ -153,6 +173,6 @@ The same as [select(array $select)](https://github.com/Allyans3/steam-market-api
 
 ### withInspectData()
 
-Used to get `inspect_items` array with response data from CSGOFloat API.
+Used to get `inspect_items` array with response data of items from CSGOFloat API.
 
 **Only for `UserInventory` method** 
