@@ -149,9 +149,7 @@ You will get:
 
 ### makeHidden(array $makeHidden)
 
-Used to remove unnecessary keys from response.
-
-The same as (select(array $select))[https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#makehiddenarray-makehidden], but remove keys.
+The same as [select(array $select)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#makehiddenarray-makehidden), but remove unnecessary keys from response.
 
 ### withInspectData()
 
