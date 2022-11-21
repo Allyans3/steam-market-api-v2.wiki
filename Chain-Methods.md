@@ -69,6 +69,8 @@ Used to select only needed keys from response.
 
 For this, you need to describe the same structure as your array. For multidimensional array with `int` keys, use `%key_name%` pattern.
 
+If you need whole array, use only name of key without brackets.
+
 For example, you will get in response:
 ```
 [
