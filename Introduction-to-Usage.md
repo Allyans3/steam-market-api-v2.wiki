@@ -1,4 +1,4 @@
-### Object way:
+### Object way
 
 ```
 use SteamApi\SteamApi;
@@ -12,7 +12,7 @@ $options = [
 var_dump($api->detailed()->getItemPricing(Apps::CSGO_ID, $options));
 ```
 
-### Static way:
+### Static way
 
 ```
 use SteamApi\SteamApi;
