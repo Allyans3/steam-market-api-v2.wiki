@@ -73,7 +73,7 @@ Keys that can be in an array:
 
 Used to make request with custom [CURL OPTIONS](https://www.php.net/manual/en/function.curl-setopt.php).
 
-You also can use it instead of [withProxy($proxy)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#withproxyarray-proxy) method as was explained in [Old Documentation#Proxy](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation#proxy).
+> You also can use it instead of [withProxy($proxy)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#withproxyarray-proxy) method as was explained in [Old Documentation#Proxy](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation#proxy).
 
 
 Example:
@@ -92,7 +92,7 @@ Used to select only needed keys from response.
 For this:
 * You need to describe the same structure as your array. 
 * For multidimensional array with `int` keys, use `%key_name%` pattern.
-* If you need whole array, write only key name without value.
+* If you need whole array, write only `key_name` without value.
 
 For example, you will get in response:
 ```php
