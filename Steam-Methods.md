@@ -104,4 +104,4 @@ List of options:
 | `context_id`       | `2`           | int        | No       | Context ID |
 | `count`            | `10`          | int        | No       | Limit the number of items returned |
 | `language`         | `english`     | string     | No       | Return data in your language |
-| `start_asset_id`   | `""`          | string     | No       | Last returned asset_id from which you need to get items |
+| `start_asset_id`   | `null`        | int        | No       | Last returned asset_id from which you need to get items |
