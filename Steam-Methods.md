@@ -95,6 +95,26 @@ List of options:
 | `exact`               | `false`       | bool     | No       | Exact search |
 | `filter`              | `[]`          | array    | No       | Filter items  |
 
+In [AppFilters](#appfilters) method you can find `categories` and `tags` for `filter` array.
+
+For correct filtering:
+1. Key is generated from `facets` array key like: `"category_{$keyName}"`
+1. Value/values is generated from `tags` array key like: `"tag_{$keyName}"`
+
+Example:
+```php
+[
+    'filter' => [
+        'category_730_Type' => ['tag_CSGO_Type_Rifle'], // Search Riffle
+        'category_730_Exterior' => [                    // by exterior
+            'tag_WearCategory2',                        // "Field-Tested"
+            'tag_WearCategory1'                         // and "Minimal Wear"
+        ]
+    ]
+]
+```
+
+
 ### UserInventory
 
 List of options:
