@@ -20,7 +20,7 @@ List of options:
 | `count`            | `10`          | int      | No       | Limit the number of items returned |
 | `country`          | `US`          | string   | No       | Your country |
 | `language`         | `english`     | string   | No       | Return data in your language |
-| `currency`         | `1`           | string   | No       | Return items with prices, converted to your currency |
+| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `filter`           | `""`          | string   | No       | Filter items by description |
 
 ### ItemNameId
@@ -39,7 +39,7 @@ List of options:
 | `item_name_id`     | `null`        | int      | Yes      | Name id of item |
 | `country`          | `US`          | string   | No       | Your country    |
 | `language`         | `english`     | string   | No       | Return data in your language |
-| `currency`         | `1`           | string   | No       | Return items with prices, converted to your currency |
+| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
 ### ItemOrdersHistogram
@@ -51,7 +51,7 @@ List of options:
 | `item_name_id`     | `null`        | int      | Yes      | Name id of item |
 | `country`          | `US`          | string   | No       | Your country    |
 | `language`         | `english`     | string   | No       | Return data in your language |
-| `currency`         | `1`           | string   | No       | Return items with prices, converted to your currency |
+| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
 ### ItemPricing
@@ -61,7 +61,7 @@ List of options:
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
 | `country`          | `US`          | string   | No       | Your country    |
-| `currency`         | `1`           | string   | No       | Return items with prices, converted to your currency |
+| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
 ### NewlyListed
 
@@ -70,7 +70,7 @@ List of options:
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `country`          | `US`          | string   | No       | Your country    |
 | `language`         | `english`     | string   | No       | Return data in your language |
-| `currency`         | `1`           | string   | No       | Return items with prices, converted to your currency |
+| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
 ### RecentlySold
 
