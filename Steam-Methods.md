@@ -19,7 +19,7 @@ List of options:
 | `start`            | `0`           | int      | No       | Allows us to specify which item to start from retrieving data |
 | `count`            | `10`          | int      | No       | Limit the number of items returned |
 | `country`          | `US`          | string   | No       | Your country |
-| `language`         | `english`     | string   | No       | Return data in your language |
+| `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `filter`           | `""`          | string   | No       | Filter items by description |
 
@@ -38,7 +38,7 @@ List of options:
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
 | `item_name_id`     | `null`        | int      | Yes      | Name id of item |
 | `country`          | `US`          | string   | No       | Your country    |
-| `language`         | `english`     | string   | No       | Return data in your language |
+| `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
@@ -50,7 +50,7 @@ List of options:
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
 | `item_name_id`     | `null`        | int      | Yes      | Name id of item |
 | `country`          | `US`          | string   | No       | Your country    |
-| `language`         | `english`     | string   | No       | Return data in your language |
+| `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
@@ -69,7 +69,7 @@ List of options:
 | Name               | Default value | Type     | Required | Description     |
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `country`          | `US`          | string   | No       | Your country    |
-| `language`         | `english`     | string   | No       | Return data in your language |
+| `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
 ### RecentlySold
@@ -123,5 +123,5 @@ List of options:
 | `steam_id`         | `""`          | string/int | Yes      | SteamID64    |
 | `context_id`       | `2`           | int        | No       | Context ID |
 | `count`            | `10`          | int        | No       | Limit the number of items returned |
-| `language`         | `english`     | string     | No       | Return data in your language |
+| `language`         | `english`     | string     | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `start_asset_id`   | `null`        | int        | No       | Last returned asset_id from which you need to get items |
