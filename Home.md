@@ -21,6 +21,7 @@ Based on [JaxWilko/steam-market-api](https://github.com/JaxWilko/steam-market-ap
 * [Introduction to Usage](https://github.com/Allyans3/steam-market-api-v2/wiki/Introduction-to-Usage)
 * [Chain Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods)
 * [Steam Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Methods)
+* [Steam Auth Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Auth-Methods)
 * [Inspect Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Inspect-Methods)
 * [Useful Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Useful-Methods)
 ###
