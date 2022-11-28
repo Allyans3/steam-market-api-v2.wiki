@@ -9,6 +9,8 @@ This package currently offers 11 API calls to Steam Market.
 
 > Options are not needed
 
+[Example of AppFilters](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/app_filters.php)
+
 ### ItemListings
 
 List of options:
@@ -23,12 +25,16 @@ List of options:
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `filter`           | `""`          | string   | No       | Filter items by description |
 
+[Example of ItemListings](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_listings.php)
+
 ### ItemNameId
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
+
+[Example of ItemNameId](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_name_id.php)
 
 ### ItemOrdersActivity
 
@@ -42,6 +48,8 @@ List of options:
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
+[Example of ItemOrdersActivity](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_orders_activity.php)
+
 ### ItemOrdersHistogram
 
 List of options:
@@ -54,6 +62,8 @@ List of options:
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
+[Example of ItemOrdersHistogram](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_orders_histogram.php)
+
 ### ItemPricing
 
 List of options:
@@ -62,6 +72,8 @@ List of options:
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
 | `country`          | `US`          | string   | No       | Your country    |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
+
+[Example of ItemPricing](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_pricing.php)
 
 ### NewlyListed
 
@@ -72,9 +84,13 @@ List of options:
 | `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
+[Example of NewlyListed](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/newly_listed.php)
+
 ### RecentlySold
 
 > Options are not needed
+
+[Example of RecentlySold](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/recently_sold.php)
 
 ### SaleHistory
 
@@ -82,6 +98,8 @@ List of options:
 | Name               | Default value | Type     | Required | Description     |
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
+
+[Example of SaleHistory](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/sale_history.php)
 
 ### SearchItems
 
@@ -114,6 +132,7 @@ Example:
 ]
 ```
 
+[Example of SearchItems](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/search_items.php)
 
 ### UserInventory
 
@@ -125,3 +144,5 @@ List of options:
 | `count`            | `10`          | int        | No       | Limit the number of items returned |
 | `language`         | `english`     | string     | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `start_asset_id`   | `null`        | int        | No       | Last returned asset_id from which you need to get items |
+
+[Example of UserInventory](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/user_inventory.php)
