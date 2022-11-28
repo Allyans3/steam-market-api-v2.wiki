@@ -5,13 +5,29 @@ This package currently offers 11 API calls to Steam Market.
 
 ## Methods
 
-### AppFilters
+* [App Filters](#app-filters)
+* [Item Listings](#item-listings)
+* [Item Name Id](#item-name-id)
+* [Item Orders Activity](#item-orders-activity)
+* [Item Orders Histogram](#item-orders-histogram)
+* [Item Pricing](#item-pricing)
+* [Newly Listed](#newly-listed)
+* [Recently Sold](#recently-sold)
+* [Sale History](#sale-history)
+* [Search Items](#search-items)
+* [User Inventory](#user-inventory)
+
+#
+
+### App Filters
 
 > Options are not needed
 
-[Example of AppFilters](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/app_filters.php)
+[Example of App Filters](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/app_filters.php)
 
-### ItemListings
+#
+
+### Item Listings
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
@@ -25,32 +41,22 @@ List of options:
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `filter`           | `""`          | string   | No       | Filter items by description |
 
-[Example of ItemListings](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_listings.php)
+[Example of Item Listings](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_listings.php)
 
-### ItemNameId
+#
 
-List of options:
-| Name               | Default value | Type     | Required | Description     |
-| ------------------ | :-----------: | :------: | :------: | --------------- |
-| `market_hash_name` | `""`          | string   | Yes      | Name of item    |
-
-[Example of ItemNameId](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_name_id.php)
-
-### ItemOrdersActivity
+### Item Name Id
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
-| `item_name_id`     | `null`        | int      | Yes      | Name id of item |
-| `country`          | `US`          | string   | No       | Your country    |
-| `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
-| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
-| `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
-[Example of ItemOrdersActivity](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_orders_activity.php)
+[Example of Item Name Id](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_name_id.php)
 
-### ItemOrdersHistogram
+#
+
+### Item Orders Activity
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
@@ -62,9 +68,27 @@ List of options:
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 | `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
 
-[Example of ItemOrdersHistogram](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_orders_histogram.php)
+[Example of Item Orders Activity](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_orders_activity.php)
 
-### ItemPricing
+#
+
+### Item Orders Histogram
+
+List of options:
+| Name               | Default value | Type     | Required | Description     |
+| ------------------ | :-----------: | :------: | :------: | --------------- |
+| `market_hash_name` | `""`          | string   | Yes      | Name of item    |
+| `item_name_id`     | `null`        | int      | Yes      | Name id of item |
+| `country`          | `US`          | string   | No       | Your country    |
+| `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
+| `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
+| `two_factor`       | `0`           | int      | No       | Checks if two-factor authentication is enabled |
+
+[Example of Item Orders Histogram](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_orders_histogram.php)
+
+#
+
+### Item Pricing
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
@@ -73,9 +97,11 @@ List of options:
 | `country`          | `US`          | string   | No       | Your country    |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
-[Example of ItemPricing](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_pricing.php)
+[Example of Item Pricing](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/item_pricing.php)
 
-### NewlyListed
+#
+
+### Newly Listed
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
@@ -84,24 +110,30 @@ List of options:
 | `language`         | `english`     | string   | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
-[Example of NewlyListed](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/newly_listed.php)
+[Example of Newly Listed](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/newly_listed.php)
 
-### RecentlySold
+#
+
+### Recently Sold
 
 > Options are not needed
 
-[Example of RecentlySold](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/recently_sold.php)
+[Example of Recently Sold](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/recently_sold.php)
 
-### SaleHistory
+#
+
+### Sale History
 
 List of options:
 | Name               | Default value | Type     | Required | Description     |
 | ------------------ | :-----------: | :------: | :------: | --------------- |
 | `market_hash_name` | `""`          | string   | Yes      | Name of item    |
 
-[Example of SaleHistory](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/sale_history.php)
+[Example of Sale History](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/sale_history.php)
 
-### SearchItems
+#
+
+### Search Items
 
 List of options:
 | Name                  | Default value | Type     | Required | Description     |
@@ -113,7 +145,7 @@ List of options:
 | `exact`               | `false`       | bool     | No       | Exact search |
 | `filter`              | `[]`          | array    | No       | Filter items  |
 
-In [AppFilters](#appfilters) method you can find `categories` and `tags` for `filter` array.
+In [App Filters](#app-filters) method you can find `categories` and `tags` for `filter` array.
 
 For correct filtering:
 1. Key is generated from `facets` array key like: `"category_{$keyName}"`
@@ -132,9 +164,11 @@ Example:
 ]
 ```
 
-[Example of SearchItems](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/search_items.php)
+[Example of Search Items](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/search_items.php)
 
-### UserInventory
+#
+
+### User Inventory
 
 List of options:
 | Name               | Default value | Type       | Required | Description     |
@@ -145,4 +179,4 @@ List of options:
 | `language`         | `english`     | string     | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `start_asset_id`   | `null`        | int        | No       | Last returned asset_id from which you need to get items |
 
-[Example of UserInventory](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/user_inventory.php)
+[Example of User Inventory](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/user_inventory.php)
