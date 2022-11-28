@@ -24,6 +24,16 @@ $api->detailed()
 
 ## Methods
 
+* [detailed()](#detailed)
+* [withProxy(array $proxy)](#withproxyarray-proxy)
+* [withCookies($cookie)](#withcookiescookie)
+* [withCustomCurlOpts(array $curlOpts)](#withcustomcurloptsarray-curlopts)
+* [select(array $select)](#selectarray-select)
+* [makeHidden(array $makeHidden)](#makehiddenarray-makehidden)
+* [withInspectData()](#withinspectdata)
+
+##
+
 ### detailed()
 
 Used to get detailed response like:
@@ -43,6 +53,8 @@ Used to get detailed response like:
     "response" => [...]
 ]
 ```
+
+#
 
 ### withProxy(array $proxy)
 
@@ -67,7 +79,7 @@ Keys that can be in an array:
 | CURLPROXY_SOCKS5          | 5       |
 | CURLPROXY_SOCKS5_HOSTNAME | 7       |
 
-
+#
 
 ### withCookies($cookie)
 
@@ -75,6 +87,7 @@ Used to make request with cookies.
 
 > You can send string or key-value array.
 
+#
 
 ### withCustomCurlOpts(array $curlOpts)
 
@@ -91,6 +104,7 @@ $curlOpts = [
 ];
 ```
 
+#
 
 ### select(array $select)
 
@@ -177,9 +191,13 @@ You will get:
 ]
 ```
 
+#
+
 ### makeHidden(array $makeHidden)
 
 The same as [select(array $select)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#makehiddenarray-makehidden), but remove unnecessary keys from response.
+
+#
 
 ### withInspectData()
 
