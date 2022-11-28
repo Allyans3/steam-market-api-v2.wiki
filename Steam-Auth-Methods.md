@@ -2,6 +2,8 @@
 
 This package currently offers 4 API calls to Steam Market with Auth cookies.
 
+You should use them with [withCookies($cookie)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#withcookiescookie) Chain method.
+
 ## Methods
 
 * [My History](#my-history)
