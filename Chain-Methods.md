@@ -69,6 +69,13 @@ Keys that can be in an array:
 
 
 
+### withCookies($cookie)
+
+Used to make request with cookies. 
+
+> You can send string or key-value array.
+
+
 ### withCustomCurlOpts(array $curlOpts)
 
 Used to make request with custom [CURL OPTIONS](https://www.php.net/manual/en/function.curl-setopt.php).
@@ -178,4 +185,4 @@ The same as [select(array $select)](https://github.com/Allyans3/steam-market-api
 
 Used to get `inspect_items` array with response data of items from CSGOFloat API.
 
-**Only for `UserInventory` method** 
+**Only for `UserInventory` and `UserInventoryAuth` methods** 
