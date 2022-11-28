@@ -8,7 +8,7 @@ Just allow you to get full information about CS:GO item.
 
 This method interact with [CSGOFloat Inspect Link API](https://github.com/csgofloat/inspect)
 
-[Example of InspectItem](https://raw.githubusercontent.com/Allyans3/steam-market-api-v2/4.x/examples/inspect_item.php)
+[Example of InspectItem](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/inspect_item.php)
 
 The response you can find on [CSGOFloat Inspect Link API](https://github.com/csgofloat/inspect#reply)
 
@@ -16,4 +16,4 @@ The response you can find on [CSGOFloat Inspect Link API](https://github.com/csg
 
 This method interact with SIH Extension API.
 
-[Example of InspectItemV2](https://raw.githubusercontent.com/Allyans3/steam-market-api-v2/4.x/examples/inspect_item_v2.php)
+[Example of InspectItemV2](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/inspect_item_v2.php)
