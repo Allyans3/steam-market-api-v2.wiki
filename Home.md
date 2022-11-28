@@ -3,7 +3,7 @@
 <p align="center">
 <a href="https://packagist.org/packages/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/v/Allyans3/steam-market-api-v2?style=flat-square" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/dt/Allyans3/steam-market-api-v2?style=flat-square" alt="Total Downloads"></a>
-<a href="https://github.com/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/l/Allyans3/steam-market-api-v2?style=flat-square" alt="License"></a>
+<a href="https://github.com/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/l/Allyans3/steam-market-api-v2?style=flat-square&color=3555555" alt="License"></a>
 </p>
 
 > **Note:** The newest version `v4.0.0` not compatible with `v3.3.1` and lower. The new version was completely rewritten due to the inability to add new functionality, methods, etc. To migrate, you need to carefully rewrite your code. Sorry for the inconvenience.  
