@@ -4,8 +4,8 @@ In the table below shows count of requests, that you can make (without auth cook
 | Method                     | Requests      |
 | -------------------------- | :-----------: |
 | AppFilters                 | ?     |
-| ItemListings               | 10+ / min     |
-| ItemListings (with filter) | 3-4 / min     |
+| ItemListings               | 3+ / min     |
+| ItemListings (with filter) | 3+ / min     |
 | ItemNameId                 | ? |
 | ItemOrdersActivity         | 1 / 10-15 sec |
 | ItemOrdersHistogram        | 1 / 5-10 sec  |
