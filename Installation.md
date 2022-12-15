@@ -7,5 +7,5 @@ composer require allyans3/steam-market-api-v2
 Dev. version:
 
 ```
-composer require allyans3/steam-market-api-v2 dev-master
+composer require allyans3/steam-market-api-v2 4.x-dev
 ```
