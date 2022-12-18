@@ -1,5 +1,7 @@
 **v4.1.0 or later is required to use this Trade Offer Methods.**
 
+In order to use these methods you need authorization cookies. To get cookies use [Protobuf Steam Auth](https://github.com/Allyans3/protobuf-steam-auth) package.
+
 ## Methods
 
 * [Accept Trade Offer](#accept-trade-offer)
