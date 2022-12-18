@@ -1,6 +1,6 @@
-**v4.0.0 or later is required to use this Steam Methods.**
+**v4.0.0 or later is required to use this Steam Auth Methods.**
 
-This package currently offers 4 API calls to Steam Market with Auth cookies.
+> In order to use these methods you need authorization cookies. To get cookies use [Protobuf Steam Auth](https://github.com/Allyans3/protobuf-steam-auth) package.
 
 You should use them with [withCookies($cookie)](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods#withcookiescookie) Chain method.
 
