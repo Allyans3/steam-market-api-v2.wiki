@@ -7,7 +7,7 @@
 * [Steam Methods (Cookie)](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Methods-(Cookie))
 * [Inspect Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Inspect-Methods)
 * [Trade Offer Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Trade-Offer-Methods)
-* [Mobile Confirmations Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Mobile-Confirmations-Methods)
+* [Mobile Confirmation Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Mobile-Confirmation-Methods)
 * [Useful Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Useful-Methods)
 ###
 * [Old Documentation (until v3.3.1)](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation)
