@@ -12,6 +12,7 @@ This package currently offers 11 API calls to Steam Market.
 * [Item Orders Histogram](#item-orders-histogram)
 * [Item Pricing](#item-pricing)
 * [Newly Listed](#newly-listed)
+* [Steam Server Time](#steam-server-time)
 * [Recently Sold](#recently-sold)
 * [Sale History](#sale-history)
 * [Search Items](#search-items)
@@ -111,6 +112,14 @@ List of options:
 | `currency`         | `1`           | int      | No       | Return items with prices, converted to your currency |
 
 [Example of Newly Listed](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/newly_listed.php)
+
+#
+
+### Steam Server Time
+
+> Options are not needed
+
+[Example of Steam Server Time](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/query_time.php)
 
 #
 
