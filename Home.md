@@ -22,8 +22,9 @@ Based on [JaxWilko/steam-market-api](https://github.com/JaxWilko/steam-market-ap
 * [Chain Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Chain-Methods)
 * [Steam Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Methods)
 * [Steam Methods (Cookie)](https://github.com/Allyans3/steam-market-api-v2/wiki/Steam-Methods-(Cookie))
-* [Trade Offer Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Trade-Offer-Methods)
 * [Inspect Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Inspect-Methods)
+* [Trade Offer Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Trade-Offer-Methods)
+* [Mobile Confirmations Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Mobile-Confirmations-Methods)
 * [Useful Methods](https://github.com/Allyans3/steam-market-api-v2/wiki/Useful-Methods)
 ###
 * [Old Documentation (until v3.3.1)](https://github.com/Allyans3/steam-market-api-v2/wiki/Old-Documentation)
