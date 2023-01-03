@@ -21,6 +21,8 @@
 
 ### Accept Trade Offer
 
+Arguments: `tradeOfferId`, `options`
+
 List of options:
 | Name               | Default value | Type       | Required | Description     |
 | ------------------ | :-----------: | :--------: | :------: | --------------- |
@@ -32,6 +34,7 @@ List of options:
 
 ### Cancel Trade Offer
 
+Arguments: `tradeOfferId`
 > Options are not needed
 
 [Example of Cancel Trade Offer](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/TradeOffers/cancel_trade_offer.php)
@@ -39,6 +42,8 @@ List of options:
 #
 
 ### Countered Offer
+
+Arguments: `tradeOfferId`, `options`
 
 List of options:
 | Name               | Default value | Type       | Required | Description     |
@@ -60,6 +65,8 @@ Keys `my_items` and `partner_items` must contains following array(-s) with keys:
 
 ### Create Trade Offer
 
+Arguments: `tradeLink`, `options`
+
 List of options:
 | Name               | Default value | Type       | Required | Description     |
 | ------------------ | :-----------: | :--------: | :------: | --------------- |
@@ -80,6 +87,8 @@ Keys `my_items` and `partner_items` must contains following array(-s) with keys:
 
 ### Decline Trade Offer
 
+Arguments: `tradeOfferId`
+
 > Options are not needed
 
 [Example of Decline Trade Offer](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/TradeOffers/decline_trade_offer.php)
@@ -87,6 +96,8 @@ Keys `my_items` and `partner_items` must contains following array(-s) with keys:
 #
 
 ### Incoming Offers
+
+Arguments: `options`
 
 List of options:
 | Name               | Default value | Type       | Required | Description     |
@@ -98,6 +109,8 @@ List of options:
 #
 
 ### Sent Offers
+
+Arguments: `options`
 
 List of options:
 | Name               | Default value | Type       | Required | Description     |
@@ -118,6 +131,8 @@ List of options:
 
 ### Trade Offer
 
+Arguments: `tradeOfferId`
+
 > Options are not needed
 
 [Example of Trade Offer](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/TradeOffers/trade_offer.php)
@@ -125,6 +140,8 @@ List of options:
 #
 
 ### Trade Receipt
+
+Arguments: `tradeOfferId`, `options`
 
 List of options:
 | Name               | Default value | Type       | Required | Description     |
