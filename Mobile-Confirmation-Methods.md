@@ -1,4 +1,4 @@
-**v4.2.0 or later is required to use this Mobile Confirmations Methods.**
+**v4.2.0 or later is required to use this Mobile Confirmation Methods.**
 
 > In order to use these methods you need authorization cookies. To get cookies use [Protobuf Steam Auth](https://github.com/Allyans3/protobuf-steam-auth) package.
 
