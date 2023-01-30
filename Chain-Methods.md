@@ -68,6 +68,9 @@ Keys that can be in an array:
 * `connect_timeout` – in seconds, default infinite
 * `user_agent` – your Useragent
 
+In `v4.2.1` added additional field, that support url based proxy services
+* `url` – for url based proxy services, for example: "http://api.example-proxyservice.com/?token=******&url="
+
 
 | cURL Proxy Type           | Integer |
 | ------------------------- | :-----: |
