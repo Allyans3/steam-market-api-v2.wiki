@@ -13,5 +13,5 @@ In the table below shows count of requests, that you can make (without auth cook
 | NewlyListed                | ?      |
 | RecentlySold                | ?      |
 | SaleHistory                | ?      |
-| SearchItems                | ?      |
+| SearchItems                | 25 / 5 min      |
 | UserInventory              | 1 / min       |
