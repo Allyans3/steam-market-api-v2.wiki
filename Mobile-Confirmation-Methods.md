@@ -7,7 +7,6 @@ You should use them with [withCookies($cookie)](https://github.com/Allyans3/stea
 ## Methods
 
 * [Confirmation List](#confirmation-list)
-* [Confirmation List V2 (Deprecated)](#confirmation-list-v2-deprecated)
 * [Confirmation Details](#confirmation-details)
 * [Confirmation Allow/Cancel](#confirmation-allowcancel)
 * [Confirmation Multi Allow/Cancel](#confirmation-multi-allowcancel)
@@ -27,21 +26,6 @@ List of options:
 | `identity_secret`  | `null`        | string     | Yes      | Secret that's used for trade confirmation |
 
 [Example of Confirmation List](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/MobileConfirmations/conf_list.php)
-
-#
-
-### Confirmation List V2 (Deprecated)
-
-Arguments: `options`
-
-List of options:
-| Name               | Default value | Type       | Required | Description     |
-| ------------------ | :-----------: | :--------: | :------: | --------------- |
-| `device_id`        | `null`        | string     | Yes      | Android device UUID |
-| `steam_id`         | `null`        | string/int | Yes      | SteamID64 |
-| `identity_secret`  | `null`        | string     | Yes      | Secret that's used for trade confirmation |
-
-[Example of Confirmation List V2 (Deprecated)](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/MobileConfirmations/conf_list_v2.php)
 
 #
 
