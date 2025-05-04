@@ -1,3 +1,9 @@
+**❗️ Since May 1, 2025, Valve has tightened the filters on the Akamai side and now using a datacenter proxy or using more expensive ones without much delay will return you – HTTP/1.1 429 Too Many Requests**
+
+**❗️ If Valve doesn't change anything, the values ​​in the table below will be irrelevant**
+
+
+
 In the table below shows count of requests, that you can make (without auth cookies) until get temporary ban from Steam(Akamai).
 
 
