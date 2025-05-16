@@ -1,1 +1,1 @@
-Powered by [Steam](https://steamcommunity.com/) and [CSGOFloat API](https://github.com/csgofloat/inspect). Is not affiliated with or endorsed by Valve Corporation.
+Powered by [Steam](https://steamcommunity.com/), [CSFloat API](https://github.com/csgofloat/inspect) and [Pricempire CS2 Inspect Service](https://github.com/pricempire/cs2-inspect-service). Is not affiliated with or endorsed by Valve Corporation.
