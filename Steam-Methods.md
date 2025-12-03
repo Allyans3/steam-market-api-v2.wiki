@@ -183,7 +183,7 @@ List of options:
 | Name               | Default value | Type       | Required | Description     |
 | ------------------ | :-----------: | :--------: | :------: | --------------- |
 | `steam_id`         | `""`          | string/int | Yes      | SteamID64    |
-| `context_id`       | `2`           | int        | No       | Context ID |
+| `context_id`       | `2`           | int        | No       | `2` - To get default skins, `16` – to get trade-locked skins |
 | `count`            | `10`          | int        | No       | Limit the number of items returned |
 | `language`         | `english`     | string     | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 | `start_asset_id`   | `null`        | int        | No       | Last returned asset_id from which you need to get items |
