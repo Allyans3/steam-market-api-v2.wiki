@@ -66,7 +66,7 @@ List of options:
 | Name               | Default value | Type       | Required | Description     |
 | ------------------ | :-----------: | :--------: | :------: | --------------- |
 | `steam_id`         | `""`          | string/int | Yes      | SteamID64    |
-| `context_id`       | `2`           | int        | No       | Context ID |
+| `context_id`       | `2`           | int        | No       | `2` - To get default skins, `16` – to get trade-locked skins |
 | `language`         | `english`     | string     | No       | Return data in your [language](https://partner.steamgames.com/doc/store/localization/languages) |
 
 [Example of User Inventory](https://github.com/Allyans3/steam-market-api-v2/blob/4.x/examples/user_inventory_auth.php)
