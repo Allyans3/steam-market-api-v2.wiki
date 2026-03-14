@@ -3,6 +3,7 @@
 <p align="center">
 <a href="https://packagist.org/packages/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/v/Allyans3/steam-market-api-v2?style=flat-square" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/dt/Allyans3/steam-market-api-v2?style=flat-square" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/Allyans3/steam-market-api-v2"><img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FAllyans3%2Fsteam-market-api-v2&label=Visitors&icon=github&color=%2344cc10"></a>
 <a href="https://github.com/Allyans3/steam-market-api-v2"><img src="https://img.shields.io/packagist/l/Allyans3/steam-market-api-v2?style=flat-square&color=3555555" alt="License"></a>
 </p>
 
